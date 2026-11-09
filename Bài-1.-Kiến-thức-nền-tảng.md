@@ -3,4 +3,4 @@ Các ứng dụng hiện đại có thể được xây dựng bằng nhiều ki
 ### Monolithic Architecture
 
 - Kết hợp các thành phần chính của ứng dụng thành một đợn vị duy nhất có thể triển khai
-  ![Monolithic Architecture](images/monolithic.png)
+  ![Monolithic Architecture](images/Monolithic Architecture.png)
